@@ -15,7 +15,9 @@ Please be aware manual steps are marked with 💪 icon and the automated are mar
 4. 💪 update package.json version
 5. 💪 commit and push to repo the updated version
 6. 💪 add tag to commit using `git tag v1.2.12` and `git push origin v1.2.12` (please be aware this does not work using vs code UI, has to be done from console)
-7. 🦾 wait for the GitHub action to run, build the extension and publish it [actions](https://github.com/Adam-it/cli-for-microsoft-365-extension/actions)
+7. 🦾 GitHub [actions](https://github.com/Adam-it/cli-for-microsoft-365-extension/actions) - build the extension 
+8. 🦾 GitHub [actions](https://github.com/Adam-it/cli-for-microsoft-365-extension/actions) - publish it to market place
+9. 🦾 Marketplace validates and updates the version
 
 ## 🤔 Things to consider
 In order to be able to automate more (for example the running and testing, I should create more unit tests to be able to check 100% of extension functionality). After that the step 1, 2 and 3 might be done with a script
