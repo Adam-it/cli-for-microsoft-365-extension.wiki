@@ -4,6 +4,7 @@ The aim is to automate as much as possible the release process of the CLI for M3
 ## 👨‍💻How was it developed
 Besides the steps which are done manually using GitHub codespaces (like updating version, testing, adding tag to commit etc.) some steps are automated using GitHub actions. The automated process is defined in [release.yml](https://github.com/Adam-it/cli-for-microsoft-365-extension/blob/main/.github/workflows/release.yml). Currently it will run only if we push a commit with any kind of tag. Ideally we should use tags like v*.*.* (like v1.2.3) for releases. Each tag is then visible in the release tag section.
 ![image](https://user-images.githubusercontent.com/58668583/170862285-7c3a2435-d587-43da-9eac-2861a27845c8.png)
+
 The flow builds the vs code extensions and publish it to the vs code marketplace.
 
 ## ✅ Process
