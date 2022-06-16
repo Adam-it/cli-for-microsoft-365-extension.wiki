@@ -12,13 +12,14 @@ Please be aware manual steps are marked with 💪 icon and the automated are mar
 1. 💪 pull CLI for M365 repo to get the latest docs in a separate location
 2. 💪 run .ps1 script to create snippet json (do it in vs code context). 
 `.\createSnippetDefenition.ps1 -cliDocsFolderPath "C:\workspace\cli-microsoft365\PnP\cli-microsoft365\docs"`
-3. 💪 hit f5 and run and test in debug the extension if works
-4. 💪 update package.json version
-5. 💪 commit and push to repo the updated version
-6. 💪 add tag to commit using `git tag v1.2.12` and `git push origin v1.2.12` (please be aware this does not work using vs code UI, has to be done from console)
-7. 🦾 GitHub [actions](https://github.com/Adam-it/cli-for-microsoft-365-extension/actions) - build the extension 
-8. 🦾 GitHub [actions](https://github.com/Adam-it/cli-for-microsoft-365-extension/actions) - publish it to market place
-9. 🦾 Marketplace validates and updates the version
+4. 💪 run `npm run compile` in order to build the react components and .ts files to the output
+5. 💪 hit f5 and run and test in debug the extension if works
+6. 💪 update package.json version
+7. 💪 commit and push to repo the updated version
+8. 💪 add tag to commit using `git tag v1.2.12` and `git push origin v1.2.12` (please be aware this does not work using vs code UI, has to be done from console)
+9. 🦾 GitHub [actions](https://github.com/Adam-it/cli-for-microsoft-365-extension/actions) - build the extension 
+10. 🦾 GitHub [actions](https://github.com/Adam-it/cli-for-microsoft-365-extension/actions) - publish it to market place
+11. 🦾 Marketplace validates and updates the version
 
 ## 🤔 Things to consider
 In order to be able to automate more (for example the running and testing, I should create more unit tests to be able to check 100% of extension functionality). After that the step 1, 2 and 3 might be done with a script
