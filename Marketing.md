@@ -2,9 +2,13 @@
 
 🆕CLI for Microsoft 365 VS Code extension release *.*.*
 https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
 now includes:
+
 👉 bla bla bla
+
 🚀 More improvements are on the way 
+
 💪 #CLIMicrosoft365
 
 ## 🐤 New feature tweet
