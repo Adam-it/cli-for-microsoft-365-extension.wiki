@@ -12,7 +12,8 @@ Please be aware manual steps are marked with 💪 icon and the automated are mar
 1. 💪 pull CLI for M365 repo to get the latest docs in a separate location
 2. 💪 run .ps1 script to create snippet json (do it in vs code context). 
 `.\createSnippetDefenition.ps1 -cliDocsFolderPath "C:\workspace\cli-microsoft365\PnP\cli-microsoft365\docs"`
-4. 💪 run `npm run compile` in order to build the react components and .ts files to the output
+3. 💪 format the snippet and data .json files
+4. 💪 run `npm run vscode:prepublish` in order to build the react components and .ts files to the output
 5. 💪 hit f5 and run and test in debug the extension if works
 6. 💪 update package.json version
 7. 💪 commit and push to repo the updated version
