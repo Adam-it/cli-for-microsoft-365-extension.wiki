@@ -12,7 +12,7 @@ now includes:
 
 💪 #CLIMicrosoft365
 
-## 🐤 New feature tweet
+## 🐤 Feature tweet
 
 ... ✍️ ToDo
 
