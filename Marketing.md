@@ -1,5 +1,7 @@
 ## 🐤 Release tweet
 
+---
+
 🆕CLI for Microsoft 365 VS Code extension release 0.0.0
 
 https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
@@ -12,13 +14,49 @@ now includes:
 
 💪 #CLIMicrosoft365
 
+---
+
 ## 🐤 Feature tweet
 
 ... ✍️ ToDo
 
 ## 🐤 Reminder tweet
 
-... ✍️ ToDo
+---
+
+👉 Writing scripts with #CLIMicrosoft365? 
+
+👉 Using VS code?
+
+👉 Looking for a tool which will boost your productivity? 
+
+Answer to all your problems 👇🤩
+
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+---
+
+👀 Still scrolling in search of that perfect VS code extension which will help you with scripts that use #CLIMicrosoft365 ? 
+
+Answer to all your problems 👇🤩
+
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+---
+
+➡️⬅️Tired of constant context switching when writing  scripts that use #CLIMicrosoft365 ? 
+
+Answer to all your problems 👇🤩
+
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+---
 
 ## 🐤 CLI marketing
 
