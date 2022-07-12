@@ -20,6 +20,66 @@ now includes:
 
 ... ✍️ ToDo
 
+## 🐤 CLI marketing
+
+---
+
+👀 Checkout the list of issues where we need your help 
+
+https://github.com/pnp/cli-microsoft365/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3A%22help+wanted%22
+
+I am waiting for your PR 👍
+
+Let me know if you need any help 😉
+
+#CLIMicrosoft365
+
+---
+
+😎Checkout the Matrix 
+
+https://pnp.github.io/script-samples/matrix.html
+
+Ever wonder what is possible with #CLIMicrosoft365? 🤩
+
+Give it a shot 👍
+
+---
+
+🔍Looking for a starting point for your script ? 🤔
+
+Ever checked out this site 👇
+
+https://pnp.github.io/cli-microsoft365/sample-scripts/
+
+#CLIMicrosoft365
+
+---
+
+💻 Are you working with PnP PowerShell and wondering what is possible with #CLIMicrosoft365. 
+
+Check out the comparison page 👇
+
+https://pnp.github.io/cli-microsoft365/about/comparison-powershell/
+
+---
+
+💪 We are constantly improving
+
+https://pnp.github.io/cli-microsoft365/about/release-notes/ 
+
+Wanna help out? Go to the issue list
+
+https://github.com/pnp/cli-microsoft365/issues
+
+pick a item and become one of our awesome contributors 🤩
+
+#CLIMicrosoft365
+
+---
+
+
+
 ## 🔧 Tools
 
 https://tweetdeck.twitter.com/
