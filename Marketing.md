@@ -18,7 +18,44 @@ now includes:
 
 ## 🐤 Feature tweet
 
-... ✍️ ToDo
+---
+
+Did you know 
+CLI for Microsoft 365 VS Code extension
+helps you pick the correct CLI command while you type 🤩?
+
+give it a try 😉
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+💪 #CLIMicrosoft365
+
+---
+
+Tired of plain dull color for you CLI commands?
+
+give CLI for Microsoft 365 VS Code extension a try 😉
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+💪 #CLIMicrosoft365
+
+---
+
+Did you know 
+CLI for Microsoft 365 VS Code extension
+has docs at the same place where you write your code. That's right, in vs code 🤩?
+
+give it a try 😉
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+💪 #CLIMicrosoft365
+
+---
 
 ## 🐤 Reminder tweet
 
