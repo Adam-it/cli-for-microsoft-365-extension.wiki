@@ -99,6 +99,15 @@ Feedback appreciated 👍
 
 ---
 
+🤩 [sample name], why not 🤔
+@ person got you covered on how to do it with #CLIMicrosoft365
+
+
+Checkout what else is possible with #CLIMicrosoft365 🤩
+https://pnp.github.io/cli-microsoft365/
+
+---
+
 👀 Checkout the list of issues where we need your help 
 
 https://github.com/pnp/cli-microsoft365/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22+label%3A%22help+wanted%22
