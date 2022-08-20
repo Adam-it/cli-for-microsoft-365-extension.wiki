@@ -20,6 +20,17 @@ now includes:
 
 ---
 
+Did you know there is an extension that helps you be more productive when creating scripts using #CLIMicrosoft365 ?
+
+Give it a try 😉
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+💪 #CLIMicrosoft365
+
+---
+
 Did you know 
 CLI for Microsoft 365 VS Code extension
 helps you pick the correct CLI command while you type 🤩?
