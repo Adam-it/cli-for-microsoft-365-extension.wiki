@@ -68,6 +68,18 @@ Feedback appreciated 👍
 
 ---
 
+Looking for a sample to kick start your script?
+Well CLI for Microsoft 365 VS Code extension has a sample gallery view which may help you find what you are looking for and create a new script file based on sample with one button click 🤩.
+
+give it a try 😉
+https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microsoft-365-extension
+
+Feedback appreciated 👍
+
+💪 #CLIMicrosoft365
+
+---
+
 ## 🐤 Reminder tweet
 
 ---
