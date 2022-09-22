@@ -8,7 +8,7 @@ https://marketplace.visualstudio.com/items?itemName=adamwojcikit.cli-for-microso
 
 now includes:
 
-👉 bla bla bla
+👉 bla bla bla (👉 aligned with CLI for Microsoft 365)
 
 🚀 More improvements are on the way 
 
