@@ -11,9 +11,9 @@ The flow builds the vs code extensions and publish it to the vs code marketplace
 Please be aware manual steps are marked with 💪 icon and the automated are marked with 🦾 icon
 1. 💪 pull CLI for M365 repo to get the latest docs in a separate location
 2. 💪 run .ps1 script to create snippet json (do it in vs code context). 
-`.\createSnippetDefenition.ps1 -cliDocsFolderPath "C:\workspace\cli-microsoft365\PnP\cli-microsoft365\docs"`
+`.\createSnippetDefenition.ps1 -cliDocsFolderPath "D:\workspace\cli-microsoft365\docs"`
 3. 💪 run .ps1 script to create samples json (do it in vs code context). 
-`.\createScriptSampleDefenition.ps1 -scriptSampleFolderPath "C:\workspace\script-samples\script-samples"`
+`.\createScriptSampleDefenition.ps1 -scriptSampleFolderPath "D:\workspace\script-samples"`
 4. 💪 format the snippet and data .json files
 5. 💪 run `npm run vscode:prepublish` in order to build the react components and .ts files to the output
 6. 💪 hit f5 and run and test in debug the extension if works
