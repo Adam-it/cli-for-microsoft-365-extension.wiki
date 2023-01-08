@@ -13,7 +13,7 @@ Please be aware manual steps are marked with 💪 icon and the automated are mar
 2. 💪 run .ps1 script to create snippet json (do it in vs code context). 
 `.\createSnippetDefenition.ps1 -cliDocsFolderPath "D:\workspace\cli-microsoft365\docs"`
 3. 💪 run .ps1 script to create samples json (do it in vs code context). 
-`.\createScriptSampleDefenition.ps1 -scriptSampleFolderPath "D:\workspace\script-samples"`
+`.\createScriptSampleDefenition.ps1 -scriptSampleFolderPath "D:\workspace\script-samples" -cliScriptSampleFolderPath "D:\workspace\cli-microsoft365\docs\docs\sample-scripts"`
 4. 💪 format the snippet and data .json files
 5. 💪 run `npm run vscode:prepublish` in order to build the react components and .ts files to the output
 6. 💪 hit f5 and run and test in debug the extension if works
